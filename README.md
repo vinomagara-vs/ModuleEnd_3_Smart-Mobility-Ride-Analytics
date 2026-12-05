@@ -3,6 +3,7 @@
 This project analyzes a ride-hailing business dataset using concepts from Mathematics for Data Science, Probability, Statistics, and Hypothesis Testing.
 The objective is to uncover operational insights, validate business assumptions, and support data-driven decision-making through analytical techniques.
 The analysis includes data preparation, exploratory data analysis, linear algebra applications, probability analysis, statistical inference, and hypothesis testing.
+
 **Problem Statement**
 Analyze a real-world ride-hailing dataset to identify operational patterns, customer behavior, and business performance indicators using mathematical and statistical methods.
 The project aims to answer business questions such as:
@@ -12,6 +13,7 @@ Do peak-hour rides generate higher revenue?
 Can ride demand probabilities be estimated for different ride categories?
 Which operational factors are most strongly related to business performance?
 Can statistical evidence support pricing or service improvements?
+
 **Tools and Libraries Used**
 Python, NumPy, Pandas, Matplotlib, Seaborn, SciPy
 **Data Preparation and Cleaning**
